@@ -1,0 +1,26 @@
+{
+  "site": "fips-paid-exit-thoughts",
+  "source_dir": "thoughts",
+  "canonical_base": "https://felixfelix-bot.github.io/fips-paid-exit-thoughts/",
+  "raw_base": "https://raw.githubusercontent.com/felixfelix-bot/fips-paid-exit-thoughts/main/",
+  "kind": 30023,
+  "default_tags": ["fips"],
+  "include_drafts": false,
+  "relays": [
+    "wss://relay.primal.net",
+    "wss://relay.snort.social",
+    "wss://nos.lol",
+    "wss://tags.brainstorm.world/relay"
+  ],
+  "search_relay": "wss://search.brainstorm.world/",
+  "house_observer": "be7bf5de068c1d842ed34a7c270507ec940f5ea51671cfd062a95e9d09420d0a",
+  "nsite": {
+    "identifier": "fips-paid-exit-thoughts",
+    "title": "Paid exits, phones and the packets in between",
+    "description": "Notes on selling a network connection between phones, routers and microcontrollers, with what is possible, what is not, what is left to build, and who should build it.",
+    "source": "https://github.com/felixfelix-bot/fips-paid-exit-thoughts",
+    "identifier": "fips-paid-exit-thoughts",
+    "url": "https://68fvlowa52zh7jlnsdwyob41pms0k0rxruet3s3s84z4svh0rvfips-paid-exit-thoughts.nsite.run/",
+    "naddr": "naddr1qqtkv6tswvkhqctfvskk27rfwskhg6r0w4nksarnqgs05glqunr5du5utke0h69wu0y6uysa9q6yecyqrr5nf34zkcfc62crqsqqpzfc7dws2f"
+  }
+}
